@@ -1,25 +1,45 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Antarctica Cinema VR - Privacy Policy</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#e8eef5;background:#0b1626}h1,h2{color:#9fd8ff}</style></head><body>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Antarctica Cinema VR - Privacy Policy</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#e8eef5;background:#0b1626}h1,h2{color:#9fd8ff}table{border-collapse:collapse;width:100%}th,td{border:1px solid #35506e;padding:8px;text-align:left;vertical-align:top}a{color:#9fd8ff}</style></head><body>
 <h1>Antarctica Cinema VR — Privacy Policy</h1>
-<p><i>Last updated: 15 December 2026</i> · Developer: <b>Kuldeep Jatav</b> (the same name shown on the store page)</p>
-<p>Antarctica Cinema VR (&quot;the app&quot;) is a video player for Meta Quest headsets.</p>
-<h2 id="what-the-app-does-with-your-data">What the app does with your data</h2>
+<p><i>Last updated: 22 December 2026</i> · Developer: <b>Kuldeep Jatav</b> (the same name shown on the store page) · Contact: <a href="mailto:sjklabs.support@gmail.com">sjklabs.support@gmail.com</a></p>
+<p>This policy covers "Antarctica Cinema VR: Movie Player" ("the app"), a video player for Meta Quest headsets. It explains what user data the app collects and processes, how it is used, who receives it, how long it is kept, and how to have it deleted.</p>
+<h2 id="summary">Summary</h2>
 <ul>
-<li><b>Your videos stay on your device.</b> The app plays video and subtitle files you pick from your headset&#x27;s storage, or from a media server (DLNA) on your own home network. Nothing is uploaded, copied or shared.</li>
-<li><b>Settings stay on your device.</b> Screen size, time of day, weather, volume, last position in a film and similar preferences are saved only on the headset.</li>
-<li><b>No accounts, no ads, no analytics, no tracking.</b> The app collects no personal information and contains no advertising or analytics SDKs.</li>
-<li><b>Local network.</b> The local network is used only to find and stream from DLNA media servers you choose. Apart from the optional Watch Together add-on below, the app sends nothing to the internet.</li>
+<li>The app processes a small amount of data to check your purchase and to run the optional Watch Together add-on.</li>
+<li>We do not keep user data on our own servers, do not sell data, and do not use it for advertising or tracking. There is no separate account to create, and there are no advertising or analytics SDKs.</li>
+<li>Your video files are never uploaded.</li>
+<li>You can request deletion of your data at any time: see <a href="#deleting-your-data">Deleting your data</a>.</li>
 </ul>
-<h2 id="watch-together">Watch Together (optional add-on)</h2>
-<p>Only while you are in a Watch Together session with a friend you invited, the app sends your <b>voice from the microphone</b>, your <b>head and hand positions</b> and the <b>play / pause / seek position</b> of the film, so you can talk, see each other in the lounge chairs and stay in sync. The microphone is used only during a session and only after you allow it.</p>
-<p>This data goes live through a small relay server (Cloudflare Workers, run on our behalf by Cloudflare, Inc.) straight to your friend. <b>Nothing is recorded, stored or logged</b>; the room disappears when you leave. Your films are never uploaded: each person plays their own copy. Invites use Meta Group Presence, and the purchase of the add-on is handled by Meta (in-app purchases).</p>
-<h2 id="meta-platform">Meta platform</h2>
-<p>The app uses the Meta Platform SDK to check that you own the app (entitlement check), to sell the optional Watch Together add-on (in-app purchase) and to send Watch Together invites (Group Presence). Meta&#x27;s handling of your account is covered by Meta&#x27;s own privacy policy.</p>
+<h2 id="platform-data">Data received through Meta Horizon Platform features</h2>
+<table>
+<tr><th>Feature</th><th>What data</th><th>How the app uses it</th><th>How long it is kept</th></tr>
+<tr><td><b>Entitlement check</b></td><td>Whether your Meta account owns the app (yes / no).</td><td>To confirm the app was obtained from the store.</td><td>Not sent to us.</td></tr>
+<tr><td><b>In-app purchases (IAP)</b></td><td>The product IDs of the add-ons you own, the add-on's name and price, and whether a checkout succeeded. The app does not receive your card or payment details; Meta handles payment.</td><td>To show the price, open Meta's checkout, and unlock and restore the Watch Together add-on.</td><td>The list of owned add-ons may be saved on your headset so they can be unlocked. It is not sent to us.</td></tr>
+<tr><td><b>Invites (Group Presence)</b></td><td>While you are in a session: the destination name ("watch_together"), a random room ID, and the fact that you can be joined. The app gives these to Meta. You choose friends in Meta's own invite panel; the app does not read or store your friends list.</td><td>To let you invite a friend and let that friend join your room.</td><td>The app clears its presence when the session ends. We keep no copy.</td></tr>
+<tr><td><b>Deep linking</b></td><td>When you accept an invite, Meta passes the room ID from that invite to the app.</td><td>Only to open the app in the correct Watch Together room.</td><td>Held in memory for the session. Not stored by us.</td></tr>
+</table>
+<h2 id="watch-together">Data used by Watch Together (optional add-on)</h2>
+<p>When you start or join a Watch Together session, the app connects to a relay server. While a friend is in the room with you, it sends the following to that friend:</p>
+<ul>
+<li><b>Your voice</b> from the microphone, so you can talk. Only if you allow the microphone permission.</li>
+<li><b>Your head and hand positions</b>, so your friend can see your avatar move.</li>
+<li><b>The file name of the video you have open, its playback position and whether it is playing</b>, so both players stay in sync. Your friend may see this file name. The video itself is not sent.</li>
+</ul>
+<p>The relay runs on Cloudflare Workers, provided by Cloudflare, Inc. as our service provider. It passes messages to the other person in the room; our relay does not record or store them. As with any internet connection, Cloudflare processes your <b>IP address</b> and connection details to deliver the service, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. The app does not send your name or Meta account ID to the relay.</p>
+<h2 id="on-device">Data kept only on your headset</h2>
+<ul>
+<li><b>Videos and subtitles.</b> The app reads files you choose from headset storage, or streams from a media server (DLNA) you choose on your home network.</li>
+<li><b>Settings and history.</b> Screen size, time of day, weather, volume, last position in a film and similar preferences.</li>
+</ul>
+<h2 id="sharing">Who receives data</h2>
+<p>Only the friend in your Watch Together room, Cloudflare (relay provider) and Meta (platform, purchases and invites), as described above. Meta's handling of your account is covered by <a href="https://www.meta.com/legal/privacy-policy/">Meta's privacy policy</a>.</p>
 <h2 id="deleting-your-data">Deleting your data</h2>
-<p>All data the app keeps is stored locally on your headset. To delete it, uninstall the app, or open Settings → Apps → Antarctica Cinema VR → Storage → Clear data. No data is held anywhere else, so there is nothing else to delete. Questions: kuldeepjatav9817@gmail.com.</p>
+<p><b>Request deletion by email:</b> write to <a href="mailto:sjklabs.support@gmail.com?subject=Data%20deletion%20request%20-%20Antarctica%20Cinema%20VR">sjklabs.support@gmail.com</a> with the subject "Data deletion request - Antarctica Cinema VR". We will reply within 30 days, delete any data we hold about you (such as support emails) and confirm when it is done. You can also ask what data we hold.</p>
+<p><b>Delete data on your headset yourself:</b> uninstall the app, or clear the app's data in the headset's storage settings. This removes saved settings, history and the saved list of owned add-ons. Your purchase record stays with Meta, so you can restore the add-on later.</p>
+<p><b>Stop sharing:</b> leave the Watch Together session, or turn off the microphone permission in the headset's settings.</p>
 <h2 id="children">Children</h2>
-<p>The app is not directed at children under 13 and does not knowingly collect personal data from anyone.</p>
+<p>The app is not directed at children under 13, and we do not knowingly collect personal data from them. If you believe a child has sent us personal data, email us and we will delete it.</p>
 <h2 id="changes">Changes</h2>
 <p>If this policy changes, the new version will be posted on this page with a new date.</p>
 <h2 id="contact">Contact</h2>
-<p>kuldeepjatav9817@gmail.com</p>
+<p>Kuldeep Jatav · <a href="mailto:sjklabs.support@gmail.com">sjklabs.support@gmail.com</a></p>
 </body></html>
